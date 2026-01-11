@@ -1,0 +1,2767 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2025-12-30T04:36:28Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/281665202",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "brand:wikipedia": "en:Chatime",
+        "cuisine": "bubble_tea",
+        "indoor_seating": "yes",
+        "name": "Chatime",
+        "outdoor_seating": "no",
+        "smoking": "no",
+        "takeaway": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.371651,
+          43.6503925
+        ]
+      },
+      "id": "node/281665202"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/577454526",
+        "addr:housenumber": "648",
+        "addr:street": "Yonge Street",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "brand:wikipedia": "en:CoCo Fresh Tea & Juice",
+        "check_date": "2025-12-13",
+        "cuisine": "bubble_tea",
+        "name": "CoCo Fresh Tea & Juice",
+        "short_name": "CoCo",
+        "takeaway": "yes",
+        "website": "https://www.cocofreshtea.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3855169,
+          43.6667695
+        ]
+      },
+      "id": "node/577454526"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/595495868",
+        "addr:city": "Toronto",
+        "addr:housenumber": "439A",
+        "addr:street": "Yonge Street",
+        "amenity": "cafe",
+        "brand": "Tiger Sugar",
+        "brand:wikidata": "Q76099070",
+        "check_date": "2025-12-13",
+        "cuisine": "bubble_tea",
+        "indoor_seating": "yes",
+        "name": "Tiger Sugar",
+        "outdoor_seating": "no",
+        "phone": "+-1416-595-9898",
+        "takeaway": "yes",
+        "website": "https://www.tigersugar.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3828217,
+          43.6611056
+        ]
+      },
+      "id": "node/595495868"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/598103108",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "check_date": "2025-07-02",
+        "cuisine": "bubble_tea",
+        "name": "CoCo Fresh Tea & Juice",
+        "short_name": "CoCo",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4352812,
+          43.660226
+        ]
+      },
+      "id": "node/598103108"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/728961599",
+        "name": "Teamendous",
+        "shop": "tea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3448601,
+          43.7348903
+        ]
+      },
+      "id": "node/728961599"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/804332642",
+        "addr:housenumber": "1021",
+        "addr:street": "Gerrard Street East",
+        "amenity": "cafe",
+        "branch": "Bubble Tea",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "cuisine": "bubble_tea",
+        "name": "CoCo Fresh Tea & Juice",
+        "short_name": "CoCo",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3373551,
+          43.668711
+        ]
+      },
+      "id": "node/804332642"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1128861518",
+        "addr:city": "Toronto",
+        "addr:housenumber": "575",
+        "addr:postcode": "M4Y 1Z2",
+        "addr:street": "Yonge Street",
+        "amenity": "cafe",
+        "brand": "machi machi",
+        "brand:en": "machi machi",
+        "brand:wikidata": "Q114828290",
+        "brand:zh": "麥吉",
+        "check_date": "2025-12-13",
+        "cuisine": "bubble_tea",
+        "name": "Machi machi",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3846437,
+          43.665537
+        ]
+      },
+      "id": "node/1128861518"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1138266228",
+        "brand": "DavidsTea",
+        "brand:wikidata": "Q3019129",
+        "brand:wikipedia": "en:DavidsTea",
+        "name": "DavidsTea",
+        "shop": "tea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3863277,
+          43.7686291
+        ]
+      },
+      "id": "node/1138266228"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1199478672",
+        "addr:housenumber": "337",
+        "addr:street": "Bloor Street West",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "cuisine": "bubble_tea",
+        "name": "Chatime",
+        "opening_hours": "Mo-Su 11:30-23:00",
+        "outdoor_seating": "yes",
+        "phone": "+1-416-901-5660",
+        "takeaway": "yes",
+        "website": "https://chatime.ca/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4006999,
+          43.6671188
+        ]
+      },
+      "id": "node/1199478672"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1334996132",
+        "addr:city": "Toronto",
+        "addr:housenumber": "1015-1017",
+        "addr:postcode": "M4W 2K9",
+        "addr:province": "ON",
+        "addr:street": "Yonge Street",
+        "name": "House of Tea",
+        "opening_hours": "Mo-Sa 10:00-18:00, Su 12:00-17:00",
+        "phone": "+1-416-922-1226",
+        "shop": "tea",
+        "website": "https://houseoftea.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.389507,
+          43.67739
+        ]
+      },
+      "id": "node/1334996132"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1355712158",
+        "addr:city": "Toronto",
+        "addr:housenumber": "3343",
+        "addr:postcode": "M4N 2M4",
+        "addr:street": "Yonge Street",
+        "level": "1",
+        "name": "T-buds",
+        "shop": "tea",
+        "website": "https://t-buds.com/",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.403523,
+          43.731308
+        ]
+      },
+      "id": "node/1355712158"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1439928378",
+        "addr:city": "Toronto",
+        "addr:housenumber": "635",
+        "addr:street": "Mount Pleasant Road",
+        "name": "It’s Tea",
+        "shop": "tea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.388471,
+          43.70477
+        ]
+      },
+      "id": "node/1439928378"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2018966951",
+        "addr:housenumber": "3401",
+        "addr:street": "Dufferin Street",
+        "addr:unit": "K711",
+        "check_date": "2025-11-30",
+        "name": "Ten Ren's Tea",
+        "phone": "+1 416-782-8288",
+        "ref:vatin": "864229596RT0001",
+        "shop": "tea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4515892,
+          43.7267087
+        ]
+      },
+      "id": "node/2018966951"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2286832919",
+        "addr:housenumber": "346",
+        "addr:street": "Bloor Street West",
+        "name": "Cuppa Tea",
+        "phone": "+1-416-926-0253",
+        "shop": "tea",
+        "website": "https://cuppateabloor.square.site/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4044677,
+          43.666664
+        ]
+      },
+      "id": "node/2286832919"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2405765140",
+        "addr:city": "Toronto",
+        "addr:housenumber": "2362",
+        "addr:postcode": "M6S 1P3",
+        "addr:street": "Bloor Street West",
+        "name": "Say Tea",
+        "phone": "+1-416-766-5425",
+        "shop": "tea",
+        "website": "https://sayteaonbloor.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.48151,
+          43.6501574
+        ]
+      },
+      "id": "node/2405765140"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3314874483",
+        "amenity": "cafe",
+        "name": "brand=Chatime",
+        "website": "https://www.healthyplanetcanada.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2353109,
+          43.7763334
+        ]
+      },
+      "id": "node/3314874483"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3330175424",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "brand:wikipedia": "en:CoCo Fresh Tea & Juice",
+        "check_date": "2025-05-19",
+        "cuisine": "bubble_tea",
+        "name": "CoCo Fresh Tea & Juice",
+        "short_name": "CoCo",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5187768,
+          43.5980738
+        ]
+      },
+      "id": "node/3330175424"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3587014141",
+        "brand": "DavidsTea",
+        "brand:wikidata": "Q3019129",
+        "brand:wikipedia": "en:DavidsTea",
+        "layer": "-1",
+        "level": "-1",
+        "name": "DavidsTea",
+        "shop": "tea",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3836035,
+          43.650381
+        ]
+      },
+      "id": "node/3587014141"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3668839194",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "cuisine": "bubble_tea",
+        "internet_access": "wlan",
+        "name": "Chatime",
+        "takeaway": "yes",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3674977,
+          43.7912327
+        ]
+      },
+      "id": "node/3668839194"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3729410887",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:en": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "brand:wikipedia": "en:Chatime",
+        "brand:zh": "日出茶太",
+        "cuisine": "bubble_tea",
+        "name": "Chatime",
+        "name:en": "Chatime",
+        "name:zh": "日出茶太",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4703617,
+          43.6740623
+        ]
+      },
+      "id": "node/3729410887"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4512229682",
+        "addr:city": "Toronto",
+        "addr:housenumber": "677",
+        "addr:street": "Bloor Street West",
+        "air_conditioning": "yes",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:en": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "brand:wikipedia": "en:Chatime",
+        "brand:zh": "日出茶太",
+        "check_date": "2025-06-17",
+        "cuisine": "bubble_tea",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "indoor_seating": "yes",
+        "name": "Chatime",
+        "name:en": "Chatime",
+        "name:zh": "日出茶太",
+        "opening_hours": "Mo-Su 12:00-22:00",
+        "outdoor_seating": "no",
+        "smoking": "no",
+        "takeaway": "yes",
+        "website": "https://chatime.com/",
+        "wheelchair": "yes",
+        "wheelchair:description": "StopGap ramp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4165447,
+          43.6638475
+        ]
+      },
+      "id": "node/4512229682"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4635856886",
+        "addr:city": "Toronto",
+        "addr:housenumber": "5494",
+        "addr:postcode": "M2N 7L3",
+        "addr:street": "Yonge Street",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:en": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "brand:wikipedia": "en:Chatime",
+        "brand:zh": "日出茶太",
+        "check_date": "2025-12-13",
+        "cuisine": "bubble_tea",
+        "name": "Chatime",
+        "name:en": "Chatime",
+        "name:zh": "日出茶太",
+        "opening_hours": "Mo-Fr 11:30-00:00",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.415427,
+          43.7781251
+        ]
+      },
+      "id": "node/4635856886"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4643368332",
+        "addr:city": "North York",
+        "addr:housenumber": "5449",
+        "addr:postcode": "M2N 5S1",
+        "addr:street": "Yonge Street",
+        "amenity": "cafe",
+        "brand": "Gong Cha",
+        "brand:wikidata": "Q5581670",
+        "brand:wikipedia": "en:Gong Cha",
+        "brand:zh": "貢茶",
+        "cuisine": "bubble_tea",
+        "int_name": "Gong Cha",
+        "name": "Gong Cha",
+        "name:zh": "貢茶",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4145885,
+          43.7772986
+        ]
+      },
+      "id": "node/4643368332"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4691471632",
+        "addr:city": "Toronto",
+        "addr:housenumber": "4750",
+        "addr:postcode": "M2N 6G5",
+        "addr:street": "Yonge Street",
+        "addr:unit": "110",
+        "amenity": "cafe",
+        "cuisine": "bubble_tea",
+        "internet_access": "yes",
+        "name": "Presotea",
+        "outdoor_seating": "yes",
+        "smoking": "outside"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4109317,
+          43.7601539
+        ]
+      },
+      "id": "node/4691471632"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5142156922",
+        "addr:city": "Toronto",
+        "addr:housenumber": "12",
+        "addr:postcode": "M5A 3C4",
+        "addr:province": "ON",
+        "addr:street": "Trinity Street",
+        "name": "Spirt of York Distillery Co.",
+        "shop": "beverages"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3597613,
+          43.6503639
+        ]
+      },
+      "id": "node/5142156922"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5159436060",
+        "addr:housenumber": "4868",
+        "addr:street": "Dundas Street West",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "brand:wikipedia": "en:CoCo Fresh Tea & Juice",
+        "check_date": "2025-07-06",
+        "cuisine": "bubble_tea",
+        "name": "CoCo Fresh Tea & Juice",
+        "opening_hours": "13:00-20:00",
+        "short_name": "CoCo",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5279365,
+          43.6499125
+        ]
+      },
+      "id": "node/5159436060"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5160913166",
+        "addr:housenumber": "4970",
+        "addr:street": "Dundas Street West",
+        "check_date": "2025-09-01",
+        "name": "Coconut Grove Nail And Esthetic Boutique",
+        "phone": "+1-416-233-1677",
+        "shop": "hairdresser",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.530146,
+          43.647468
+        ]
+      },
+      "id": "node/5160913166"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5171374569",
+        "addr:housenumber": "3250",
+        "addr:postcode": "M1V 0C4",
+        "addr:street": "Midland Avenue",
+        "addr:unit": "G107",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:en": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "brand:wikipedia": "en:Chatime",
+        "brand:zh": "日出茶太",
+        "cuisine": "bubble_tea",
+        "name": "Chatime",
+        "name:en": "Chatime",
+        "name:zh": "日出茶太",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2881816,
+          43.8048944
+        ]
+      },
+      "id": "node/5171374569"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5171376122",
+        "addr:housenumber": "3260",
+        "addr:postcode": "M1V 0C5",
+        "addr:street": "Midland Avenue",
+        "addr:unit": "F107",
+        "amenity": "cafe",
+        "brand": "The Alley",
+        "brand:en": "The Alley",
+        "brand:wikidata": "Q126456355",
+        "brand:zh": "鹿角巷 The Alley",
+        "cuisine": "bubble_tea",
+        "name": "The Alley",
+        "name:en": "The Alley",
+        "name:zh": "鹿角巷 The Alley",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2891954,
+          43.8046389
+        ]
+      },
+      "id": "node/5171376122"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5171378828",
+        "addr:housenumber": "3272",
+        "addr:postcode": "M1V 0C7",
+        "addr:street": "Midland Avenue",
+        "amenity": "cafe",
+        "brand": "Sharetea",
+        "brand:wikidata": "Q64827032",
+        "cuisine": "bubble_tea",
+        "name": "Sharetea",
+        "name:en": "Sharetea",
+        "name:zh": "歇腳亭",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2902039,
+          43.8050299
+        ]
+      },
+      "id": "node/5171378828"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5266291988",
+        "amenity": "cafe",
+        "brand": "Sharetea",
+        "brand:wikidata": "Q64827032",
+        "cuisine": "bubble_tea",
+        "name": "Sharetea",
+        "name:en": "Sharetea",
+        "name:zh": "歇腳亭",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3707901,
+          43.7680462
+        ]
+      },
+      "id": "node/5266291988"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5272994123",
+        "addr:housenumber": "264",
+        "addr:postcode": "M5T 2E4",
+        "addr:street": "Spadina Avenue",
+        "air_conditioning": "yes",
+        "amenity": "cafe",
+        "brand": "Kung Fu Tea",
+        "brand:wikidata": "Q66023886",
+        "cuisine": "bubble_tea",
+        "drive_through": "no",
+        "email": "kfteatoronto@hotmail.com",
+        "indoor_seating": "yes",
+        "level": "0",
+        "name": "Kung Fu Tea",
+        "opening_hours": "Mo-Th 11:00-23:30; Fr-Su 11:30-00:00",
+        "outdoor_seating": "no",
+        "phone": "+1-416-260-1519",
+        "smoking": "no",
+        "takeaway": "yes",
+        "toilets": "yes",
+        "website": "https://www.kfteatoronto.com/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3979519,
+          43.6519912
+        ]
+      },
+      "id": "node/5272994123"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5363906022",
+        "addr:city": "East York",
+        "addr:housenumber": "89",
+        "addr:street": "Research Road",
+        "addr:unit": "200",
+        "name": "Pluck Tea Inc",
+        "phone": "+1-416-882-7787",
+        "shop": "tea",
+        "website": "https://pluckteas.com/",
+        "wheelchair": "yes",
+        "wheelchair:description": "StopGap ramp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3520848,
+          43.7131382
+        ]
+      },
+      "id": "node/5363906022"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5508901522",
+        "addr:city": "Toronto",
+        "addr:housenumber": "390",
+        "addr:street": "Queen Street West",
+        "amenity": "cafe",
+        "brand": "Gong Cha",
+        "brand:wikidata": "Q5581670",
+        "brand:wikipedia": "en:Gong Cha",
+        "brand:zh": "貢茶",
+        "check_date": "2025-10-18",
+        "cuisine": "bubble_tea",
+        "int_name": "Gong Cha",
+        "name": "Gong Cha",
+        "name:zh": "貢茶",
+        "takeaway": "yes",
+        "wheelchair": "yes",
+        "wheelchair:description": "StopGap ramp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3968767,
+          43.6487475
+        ]
+      },
+      "id": "node/5508901522"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5693900419",
+        "addr:city": "Toronto",
+        "addr:housenumber": "5425",
+        "addr:postcode": "M2N 5R6",
+        "addr:street": "Yonge Street",
+        "brand": "Happy Lemon",
+        "brand:wikidata": "Q109968422",
+        "check_date": "2025-12-13",
+        "cuisine": "bubble_tea",
+        "disused:amenity": "cafe",
+        "name": "Happy Lemon",
+        "opening_hours": "Su-Th 11:30-23:30; Fr,Sa 11:30-01:30",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.414403,
+          43.7763936
+        ]
+      },
+      "id": "node/5693900419"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5711621727",
+        "addr:city": "Toronto",
+        "addr:housenumber": "10",
+        "addr:street": "Dundas Street East",
+        "name": "Presotea",
+        "shop": "tea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3809981,
+          43.6569085
+        ]
+      },
+      "id": "node/5711621727"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5711958522",
+        "addr:city": "Toronto",
+        "addr:housenumber": "461",
+        "addr:postcode": "M5V 2A9",
+        "addr:street": "Queen Street West",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:en": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "brand:wikipedia": "en:Chatime",
+        "brand:zh": "日出茶太",
+        "cuisine": "bubble_tea",
+        "name": "Chatime",
+        "name:en": "Chatime",
+        "name:zh": "日出茶太",
+        "phone": "+1-416-603-7888",
+        "takeaway": "yes",
+        "website": "https://chatime.com/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3972625,
+          43.6484581
+        ]
+      },
+      "id": "node/5711958522"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5720632724",
+        "addr:city": "Toronto",
+        "addr:housenumber": "668",
+        "addr:postcode": "M6G 1B9",
+        "addr:street": "College Street",
+        "amenity": "cafe",
+        "name": "Coco's",
+        "phone": "+1 416-792-8890",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4166327,
+          43.6552355
+        ]
+      },
+      "id": "node/5720632724"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5721283769",
+        "amenity": "cafe",
+        "brand": "Gong Cha",
+        "brand:wikidata": "Q5581670",
+        "brand:wikipedia": "en:Gong Cha",
+        "brand:zh": "貢茶",
+        "cuisine": "bubble_tea",
+        "int_name": "Gong Cha",
+        "name": "Gong Cha",
+        "name:en": "Gong Cha",
+        "name:zh": "貢茶",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4146576,
+          43.777279
+        ]
+      },
+      "id": "node/5721283769"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5790583405",
+        "access": "customers",
+        "addr:city": "Toronto",
+        "addr:housenumber": "4750",
+        "addr:street": "Yonge Street",
+        "addr:unit": "110",
+        "entrance": "shop",
+        "name": "Presotea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4108775,
+          43.760154
+        ]
+      },
+      "id": "node/5790583405"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5970902402",
+        "addr:city": "Toronto",
+        "addr:housenumber": "352",
+        "addr:postcode": "M5V 2A2",
+        "addr:street": "Queen Street West",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "brand:wikipedia": "en:CoCo Fresh Tea & Juice",
+        "contact:instagram": "cocoteaontario",
+        "cuisine": "bubble_tea",
+        "name": "CoCo Fresh Tea & Juice",
+        "opening_hours": "Mo-Th 12:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-22:00",
+        "phone": "+1-416-977-9090",
+        "short_name": "CoCo",
+        "takeaway": "yes",
+        "website": "https://www.cocofreshtea.ca",
+        "website:menu": "https://gosnappy.io/owa/snappy/detail/G2991/2992/m/menu_254"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3953923,
+          43.6491526
+        ]
+      },
+      "id": "node/5970902402"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5986863970",
+        "addr:city": "North York",
+        "addr:housenumber": "17",
+        "addr:postcode": "M2N 7K4",
+        "addr:street": "Finch Avenue West",
+        "addr:unit": "B",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "brand:wikipedia": "en:CoCo Fresh Tea & Juice",
+        "cuisine": "bubble_tea",
+        "name": "CoCo Fresh Tea & Juice",
+        "opening_hours": "Mo-Th 11:30-00:00; Fr-Sa 11:30-01:00; Su 12:00-00:00",
+        "short_name": "CoCo",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4171813,
+          43.7791878
+        ]
+      },
+      "id": "node/5986863970"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5986981494",
+        "addr:city": "Scarborough",
+        "addr:street": "Town Centre Court",
+        "addr:unit": "104",
+        "amenity": "cafe",
+        "brand": "Gong Cha",
+        "brand:wikidata": "Q5581670",
+        "brand:wikipedia": "en:Gong Cha",
+        "brand:zh": "貢茶",
+        "cuisine": "bubble_tea",
+        "int_name": "Gong Cha",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Gong Cha",
+        "name:zh": "貢茶",
+        "opening_hours": "Mo-Su 12:00-24:00",
+        "outdoor_seating": "no",
+        "payment:alipay": "yes",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:wechat": "yes",
+        "phone": "+1 416 792 1008",
+        "shop": "tea",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2559307,
+          43.7735463
+        ]
+      },
+      "id": "node/5986981494"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5987043918",
+        "addr:street": "Midland Avenue",
+        "addr:unit": "G112",
+        "amenity": "cafe",
+        "brand": "Happy Lemon",
+        "brand:wikidata": "Q109968422",
+        "cuisine": "bubble_tea",
+        "name": "Happy Lemon",
+        "name:en": "Happy Lemon",
+        "name:zh": "快樂檸檬",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2878483,
+          43.8049324
+        ]
+      },
+      "id": "node/5987043918"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5987043921",
+        "addr:city": "Scarborough",
+        "addr:postcode": "M1V 0C7",
+        "addr:street": "Midland Avenue",
+        "amenity": "cafe",
+        "name": "Boba Boy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2880465,
+          43.804895
+        ]
+      },
+      "id": "node/5987043921"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6001296590",
+        "addr:housenumber": "412",
+        "addr:street": "Danforth Avenue",
+        "check_date": "2024-09-12",
+        "name": "Tsaa",
+        "shop": "tea",
+        "website": "https://instagram.com/tsaateashop",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3513536,
+          43.6778196
+        ]
+      },
+      "id": "node/6001296590"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6068842914",
+        "amenity": "cafe",
+        "brand": "Gong Cha",
+        "brand:wikidata": "Q5581670",
+        "brand:wikipedia": "en:Gong Cha",
+        "brand:zh": "貢茶",
+        "cuisine": "bubble_tea",
+        "int_name": "Gong Cha",
+        "name": "Gong Cha",
+        "name:zh": "貢茶",
+        "outdoor_seating": "no",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5005108,
+          43.7702114
+        ]
+      },
+      "id": "node/6068842914"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6307475006",
+        "addr:housenumber": "1500",
+        "addr:street": "Royal York Road",
+        "name": "Pure Water & Wine",
+        "shop": "beverages"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5318787,
+          43.6916895
+        ]
+      },
+      "id": "node/6307475006"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6323420469",
+        "addr:housenumber": "25",
+        "addr:street": "The West Mall",
+        "brand": "DavidsTea",
+        "brand:wikidata": "Q3019129",
+        "check_date": "2025-04-27",
+        "level": "0",
+        "name": "DavidsTea",
+        "shop": "tea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5575912,
+          43.6113535
+        ]
+      },
+      "id": "node/6323420469"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6356497976",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:en": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "brand:wikipedia": "en:Chatime",
+        "brand:zh": "日出茶太",
+        "check_date": "2025-11-30",
+        "cuisine": "bubble_tea",
+        "name": "Chatime",
+        "name:en": "Chatime",
+        "name:zh": "日出茶太",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4489565,
+          43.725226
+        ]
+      },
+      "id": "node/6356497976"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6357286293",
+        "addr:city": "Toronto",
+        "addr:housenumber": "621",
+        "addr:street": "Bloor Street West",
+        "amenity": "cafe",
+        "check_date": "2025-06-17",
+        "name": "The Alley",
+        "website": "https://www.the-alley.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4140777,
+          43.6643935
+        ]
+      },
+      "id": "node/6357286293"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6358036494",
+        "name": "Sparkling Fresh Water",
+        "shop": "beverages"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5044637,
+          43.7040365
+        ]
+      },
+      "id": "node/6358036494"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6359437301",
+        "addr:housenumber": "413",
+        "addr:street": "Jane Street",
+        "name": "Coco's Closet",
+        "second_hand": "yes",
+        "shop": "clothes",
+        "website": "https://cocosclosetco.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4881773,
+          43.6587719
+        ]
+      },
+      "id": "node/6359437301"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6359447133",
+        "addr:housenumber": "356",
+        "addr:street": "Jane Street",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "cuisine": "bubble_tea",
+        "diet:gluten_free": "yes",
+        "name": "CoCo Fresh Tea & Juice",
+        "opening_hours": "Tu-Sa 10:00-18:00; Su 12:00-17:00; Mo closed",
+        "phone": "+1-647-351-4005",
+        "shop": "chocolate",
+        "short_name": "CoCo",
+        "takeaway": "yes",
+        "website": "https://cocochocolates.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.487698,
+          43.6576054
+        ]
+      },
+      "id": "node/6359447133"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6545586925",
+        "amenity": "cafe",
+        "name": "Cocoon Coffee"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.465136,
+          43.730802
+        ]
+      },
+      "id": "node/6545586925"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6546274461",
+        "addr:city": "Toronto",
+        "addr:housenumber": "372",
+        "addr:street": "Yonge Street",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "check_date": "2025-12-13",
+        "cuisine": "bubble_tea",
+        "name": "CoCo Fresh Tea & Juice",
+        "outdoor_seating": "no",
+        "short_name": "CoCo",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3822284,
+          43.6587128
+        ]
+      },
+      "id": "node/6546274461"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6551673034",
+        "amenity": "cafe",
+        "name": "Boba Boy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3923988,
+          43.6405547
+        ]
+      },
+      "id": "node/6551673034"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6570353541",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "brand:wikipedia": "en:CoCo Fresh Tea & Juice",
+        "cuisine": "bubble_tea",
+        "name": "CoCo Fresh Tea & Juice",
+        "short_name": "CoCo",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3128722,
+          43.7570597
+        ]
+      },
+      "id": "node/6570353541"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6589808693",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "check_date": "2025-06-08",
+        "cuisine": "bubble_tea",
+        "level": "0",
+        "name": "Chatime",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2575049,
+          43.7753467
+        ]
+      },
+      "id": "node/6589808693"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6589905578",
+        "brand": "DavidsTea",
+        "brand:wikidata": "Q3019129",
+        "brand:wikipedia": "en:DavidsTea",
+        "level": "1",
+        "name": "DavidsTea",
+        "shop": "tea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2587587,
+          43.7763421
+        ]
+      },
+      "id": "node/6589905578"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6589930586",
+        "level": "1",
+        "name": "Ten Ren's Tea",
+        "shop": "tea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2584771,
+          43.776712
+        ]
+      },
+      "id": "node/6589930586"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6589930746",
+        "amenity": "fast_food",
+        "cuisine": "bubble_tea",
+        "level": "1",
+        "name": "The Alley"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2571819,
+          43.7760957
+        ]
+      },
+      "id": "node/6589930746"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6594592577",
+        "name": "Gensis Pure Water System",
+        "shop": "beverages"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2287897,
+          43.7674038
+        ]
+      },
+      "id": "node/6594592577"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6710422918",
+        "level": "1",
+        "name": "Fresh Tea Shop",
+        "shop": "tea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3992265,
+          43.7073708
+        ]
+      },
+      "id": "node/6710422918"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6712340474",
+        "amenity": "cafe",
+        "brand": "Gong Cha",
+        "brand:wikidata": "Q5581670",
+        "brand:wikipedia": "en:Gong Cha",
+        "brand:zh": "貢茶",
+        "cuisine": "bubble_tea",
+        "indoor_seating": "yes",
+        "int_name": "Gong Cha",
+        "level": "-3",
+        "name": "Gong Cha",
+        "name:zh": "貢茶",
+        "outdoor_seating": "no",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3812114,
+          43.6547692
+        ]
+      },
+      "id": "node/6712340474"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6712345506",
+        "brand": "DavidsTea",
+        "brand:wikidata": "Q3019129",
+        "brand:wikipedia": "en:DavidsTea",
+        "check_date": "2024-09-04",
+        "level": "-1",
+        "name": "DavidsTea",
+        "shop": "tea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3809678,
+          43.65519
+        ]
+      },
+      "id": "node/6712345506"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6820739739",
+        "addr:housenumber": "1414",
+        "addr:street": "Dundas Street West",
+        "name": "Kitten & The Bear",
+        "phone": "+1-647-926-9711",
+        "shop": "tea",
+        "website": "https://kittenandthebear.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4292366,
+          43.6497077
+        ]
+      },
+      "id": "node/6820739739"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6959206657",
+        "addr:housenumber": "132",
+        "addr:street": "Dundas Street West",
+        "air_conditioning": "yes",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:en": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "brand:wikipedia": "en:Chatime",
+        "brand:zh": "日出茶太",
+        "check_date": "2023-07-16",
+        "cuisine": "bubble_tea",
+        "indoor_seating": "no",
+        "level": "0",
+        "name": "Chatime",
+        "name:en": "Chatime",
+        "name:zh": "日出茶太",
+        "opening_hours": "Mo-Su 11:30-23:00",
+        "outdoor_seating": "no",
+        "phone": "+1-647-340-8406",
+        "takeaway": "only",
+        "website": "https://chatime.ca/",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3847106,
+          43.6556486
+        ]
+      },
+      "id": "node/6959206657"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7376876376",
+        "addr:city": "Toronto",
+        "addr:housenumber": "671",
+        "addr:street": "St. Clair Avenue West",
+        "air_conditioning": "yes",
+        "amenity": "cafe",
+        "name": "Cocoa Latte",
+        "outdoor_seating": "yes",
+        "phone": "+1 416 792 8696",
+        "website": "https://www.cocoalatte.ca"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4250661,
+          43.6816499
+        ]
+      },
+      "id": "node/7376876376"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7553715285",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "cuisine": "bubble_tea",
+        "name": "CoCo Fresh Tea & Juice",
+        "outdoor_seating": "no",
+        "short_name": "CoCo",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4920508,
+          43.7735262
+        ]
+      },
+      "id": "node/7553715285"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7560203722",
+        "name": "Coconuda",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4192242,
+          43.7328381
+        ]
+      },
+      "id": "node/7560203722"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7575669936",
+        "addr:housenumber": "633",
+        "addr:street": "Bloor Street West",
+        "amenity": "cafe",
+        "brand": "Kung Fu Tea",
+        "brand:wikidata": "Q66023886",
+        "check_date": "2025-06-17",
+        "cuisine": "bubble_tea",
+        "name": "Kung Fu Tea",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4144339,
+          43.6643177
+        ]
+      },
+      "id": "node/7575669936"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7596808396",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "cuisine": "bubble_tea",
+        "name": "CoCo Fresh Tea & Juice",
+        "short_name": "CoCo",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3590617,
+          43.7540043
+        ]
+      },
+      "id": "node/7596808396"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7640168692",
+        "check_date": "2024-07-31",
+        "name": "Coco Market",
+        "shop": "health_food"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3899421,
+          43.6775685
+        ]
+      },
+      "id": "node/7640168692"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7835399683",
+        "addr:housenumber": "626",
+        "addr:street": "Yonge Street",
+        "amenity": "cafe",
+        "branch": "Innovation Bar",
+        "brand": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "brand:wikipedia": "en:Chatime",
+        "cuisine": "bubble_tea",
+        "name": "Chatime",
+        "outdoor_seating": "no",
+        "takeaway": "yes",
+        "website": "https://chatime.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3852678,
+          43.6662349
+        ]
+      },
+      "id": "node/7835399683"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7835427950",
+        "addr:housenumber": "604",
+        "addr:street": "Yonge Street",
+        "amenity": "cafe",
+        "cuisine": "tea",
+        "name": "Molly Tea",
+        "opening_hours": "Mo-Su 11:00-23:00",
+        "website": "https://mollyteaca.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3850153,
+          43.6656405
+        ]
+      },
+      "id": "node/7835427950"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7835431886",
+        "addr:housenumber": "584",
+        "addr:street": "Yonge Street",
+        "amenity": "cafe",
+        "brand": "Kung Fu Tea",
+        "brand:wikidata": "Q66023886",
+        "cuisine": "bubble_tea",
+        "name": "Kung Fu Tea",
+        "phone": "+1-416-551-8580",
+        "takeaway": "yes",
+        "website": "https://www.kungfuteaontario.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3848483,
+          43.6652266
+        ]
+      },
+      "id": "node/7835431886"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9136486525",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "brand:wikipedia": "en:CoCo Fresh Tea & Juice",
+        "cuisine": "bubble_tea",
+        "name": "CoCo Fresh Tea & Juice",
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "short_name": "CoCo",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2233277,
+          43.8059706
+        ]
+      },
+      "id": "node/9136486525"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9139130725",
+        "addr:city": "Scarborough",
+        "addr:housenumber": "8",
+        "addr:postcode": "M1P5B7",
+        "addr:province": "Ontario",
+        "addr:street": "William Kitchen Road",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "cuisine": "bubble_tea",
+        "name": "CoCo Fresh Tea & Juice",
+        "opening_hours": "Mo-Su 11:00-23:00",
+        "short_name": "CoCo",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2804274,
+          43.771853
+        ]
+      },
+      "id": "node/9139130725"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9156583245",
+        "addr:housenumber": "371",
+        "addr:street": "Spadina Avenue",
+        "air_conditioning": "yes",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "brand:wikipedia": "en:CoCo Fresh Tea & Juice",
+        "check_date": "2025-05-25",
+        "cuisine": "bubble_tea",
+        "indoor_seating": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "customers",
+        "internet_access:password": "ilovecoco",
+        "internet_access:ssid": "COCO FRESH TEA & JUICE",
+        "name": "CoCo Fresh Tea & Juice",
+        "opening_hours": "Su-Th 11:00-22:00; Fr,Sa 11:00-23:00",
+        "outdoor_seating": "no",
+        "short_name": "CoCo",
+        "smoking": "no",
+        "takeaway": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3988967,
+          43.6558216
+        ]
+      },
+      "id": "node/9156583245"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9214998844",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "brand:wikipedia": "en:Chatime",
+        "cuisine": "bubble_tea",
+        "name": "Chatime",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.419589,
+          43.7977293
+        ]
+      },
+      "id": "node/9214998844"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9764553784",
+        "addr:housenumber": "3812",
+        "addr:street": "Bloor Street West",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "brand:wikipedia": "en:Chatime",
+        "check_date": "2025-07-03",
+        "cuisine": "bubble_tea",
+        "name": "Chatime",
+        "opening_hours": "Mo-Fr 12:00-22:00; Sa-Su 11:00-22:00",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5364896,
+          43.6418938
+        ]
+      },
+      "id": "node/9764553784"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9813411037",
+        "addr:housenumber": "368",
+        "addr:street": "Broadview Avenue",
+        "amenity": "restaurant",
+        "cuisine": "bubble_tea",
+        "name": "Boba Boy",
+        "phone": "+-1416-519-5694",
+        "smoking": "no",
+        "website": "https://bobaboytea.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3527789,
+          43.6653633
+        ]
+      },
+      "id": "node/9813411037"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9963662342",
+        "addr:city": "Etobicoke",
+        "addr:housenumber": "5425",
+        "addr:postcode": "M9B 1B1",
+        "addr:province": "ON",
+        "addr:street": "Dundas Street West",
+        "addr:unit": "A",
+        "amenity": "cafe",
+        "brand": "Gong Cha",
+        "brand:wikidata": "Q5581670",
+        "brand:zh": "貢茶",
+        "check_date": "2025-07-13",
+        "cuisine": "bubble_tea",
+        "int_name": "Gong Cha",
+        "internet_access": "wlan",
+        "internet_access:fee": "customers",
+        "name": "Gong Cha",
+        "name:zh": "貢茶",
+        "opening_hours": "Mo-Th,Su 12:00-23:00; Fr-Sa 12:00-24:30",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5418479,
+          43.6338889
+        ]
+      },
+      "id": "node/9963662342"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10122823669",
+        "addr:housenumber": "327",
+        "addr:street": "Yonge Street",
+        "check_date": "2025-12-13",
+        "name": "Presotea",
+        "opening_hours": "Mo-Th, Su 12:00-22:00; Fr, Sa 12:00-23:00",
+        "shop": "tea",
+        "website": "https://www.presotea.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3810281,
+          43.656932
+        ]
+      },
+      "id": "node/10122823669"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10159822795",
+        "addr:housenumber": "451",
+        "addr:street": "Danforth Avenue",
+        "amenity": "cafe",
+        "brand": "Gong Cha",
+        "brand:wikidata": "Q5581670",
+        "brand:zh": "貢茶",
+        "check_date": "2023-05-10",
+        "cuisine": "bubble_tea",
+        "int_name": "Gong Cha",
+        "name": "Gong Cha",
+        "name:en": "Gong Cha",
+        "name:zh": "貢茶",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3503763,
+          43.6777003
+        ]
+      },
+      "id": "node/10159822795"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10885250292",
+        "amenity": "cafe",
+        "brand": "Kung Fu Tea",
+        "brand:wikidata": "Q66023886",
+        "check_date": "2023-05-10",
+        "cuisine": "bubble_tea",
+        "level": "0",
+        "name": "Kung Fu Tea",
+        "name:en": "Kung Fu Tea",
+        "opening_hours": "Mo-Th 12:00-22:00; Fr-Su 11:00-23:00",
+        "takeaway": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3536558,
+          43.6770692
+        ]
+      },
+      "id": "node/10885250292"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11038159605",
+        "amenity": "cafe",
+        "brand": "Kung Fu Tea",
+        "brand:wikidata": "Q66023886",
+        "cuisine": "bubble_tea",
+        "indoor_seating": "yes",
+        "internet_access:ssid": "Kung Fu Tea - Cumberland",
+        "name": "Kung Fu Tea",
+        "outdoor_seating": "no",
+        "smoking": "no",
+        "survey:date": "2023-07-10",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3913667,
+          43.6703393
+        ]
+      },
+      "id": "node/11038159605"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11067045281",
+        "addr:housenumber": "2352",
+        "addr:street": "Yonge Street",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "check_date": "2023-07-22",
+        "cuisine": "bubble_tea",
+        "drive_through": "no",
+        "level": "0",
+        "name": "CoCo Fresh Tea & Juice",
+        "outdoor_seating": "no",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:interac": "yes",
+        "phone": "+1 4163226860",
+        "short_name": "CoCo",
+        "takeaway": "yes",
+        "website": "https://www.cocofreshtea.ca/",
+        "website:menu": "https://gosnappy.io/owa/snappy/detail/G2991/2997/m/menu_254"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3989619,
+          43.7085332
+        ]
+      },
+      "id": "node/11067045281"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11174647213",
+        "brand": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "cuisine": "bubble_tea",
+        "name": "Chatime",
+        "shop": "vacant",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3951638,
+          43.6586901
+        ]
+      },
+      "id": "node/11174647213"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11226006472",
+        "addr:city": "Toronto",
+        "addr:housenumber": "60",
+        "addr:postcode": "M1P 5J5",
+        "addr:province": "ON",
+        "addr:street": "Brian Harrison Way",
+        "addr:unit": "4",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "cuisine": "bubble_tea",
+        "delivery": "yes",
+        "name": "CoCo Fresh Tea & Juice",
+        "opening_hours": "Mo-Su 12:00-22:00",
+        "outdoor_seating": "no",
+        "phone": "+1 647 345 2996",
+        "short_name": "CoCo",
+        "takeaway": "yes",
+        "website": "https://www.cocofreshtea.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2574876,
+          43.773859
+        ]
+      },
+      "id": "node/11226006472"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11498783806",
+        "addr:city": "Toronto",
+        "addr:housenumber": "382",
+        "addr:postcode": "M5B 1S9",
+        "addr:province": "ON",
+        "addr:street": "Yonge Street",
+        "air_conditioning": "yes",
+        "amenity": "cafe",
+        "brand": "The Alley",
+        "brand:en": "The Alley",
+        "brand:wikidata": "Q126456355",
+        "brand:zh": "鹿角巷 The Alley",
+        "changing_table": "no",
+        "cuisine": "bubble_tea",
+        "indoor_seating": "yes",
+        "level": "0",
+        "name": "The Alley",
+        "name:en": "The Alley",
+        "name:zh": "鹿角巷 The Alley",
+        "opening_hours": "Mo-Su 12:00-23:00",
+        "outdoor_seating": "pedestrian_zone",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "smoking": "no",
+        "takeaway": "yes",
+        "toilets": "yes",
+        "toilets:wheelchair": "yes",
+        "website": "https://www.the-alley.ca",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3831239,
+          43.6595509
+        ]
+      },
+      "id": "node/11498783806"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11582915484",
+        "amenity": "cafe",
+        "brand": "Gong Cha",
+        "brand:wikidata": "Q5581670",
+        "brand:zh": "貢茶",
+        "check_date": "2025-04-20",
+        "cuisine": "bubble_tea",
+        "int_name": "Gong Cha",
+        "name": "Gong Cha",
+        "name:zh": "貢茶",
+        "opening_hours": "11:00-24:00",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3970514,
+          43.7014705
+        ]
+      },
+      "id": "node/11582915484"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11663595155",
+        "amenity": "cafe",
+        "brand": "Gong Cha",
+        "brand:wikidata": "Q5581670",
+        "brand:zh": "貢茶",
+        "cuisine": "bubble_tea",
+        "int_name": "Gong Cha",
+        "name": "Gong Cha",
+        "name:zh": "貢茶",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3642125,
+          43.6450078
+        ]
+      },
+      "id": "node/11663595155"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11891397686",
+        "amenity": "cafe",
+        "brand": "Kung Fu Tea",
+        "brand:wikidata": "Q66023886",
+        "check_date": "2025-07-21",
+        "cuisine": "bubble_tea",
+        "name": "Kung Fu Tea",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.478114,
+          43.624198
+        ]
+      },
+      "id": "node/11891397686"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11980955329",
+        "addr:housenumber": "60",
+        "addr:street": "Huron Street",
+        "amenity": "cafe",
+        "brand": "Chicha San Chen",
+        "brand:en": "Chicha San Chen",
+        "brand:wikidata": "Q133042869",
+        "brand:zh": "吃茶三千",
+        "check_date": "2024-06-14",
+        "cuisine": "bubble_tea",
+        "level": "0",
+        "name": "Chicha San Chen",
+        "name:en": "Chicha San Chen",
+        "name:zh": "吃茶三千",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3961754,
+          43.6530079
+        ]
+      },
+      "id": "node/11980955329"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12042628338",
+        "amenity": "cafe",
+        "brand": "Kung Fu Tea",
+        "brand:wikidata": "Q66023886",
+        "cuisine": "bubble_tea",
+        "name": "Kung Fu Tea",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5567401,
+          43.7137632
+        ]
+      },
+      "id": "node/12042628338"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12190946447",
+        "addr:city": "Toronto",
+        "addr:housenumber": "633",
+        "addr:postcode": "M1V 5N1",
+        "addr:province": "ON",
+        "addr:street": "Silver Star Boulevard",
+        "addr:unit": "115",
+        "amenity": "cafe",
+        "brand": "Yi Fang Tea",
+        "brand:en": "Yi Fang Tea",
+        "brand:wikidata": "Q66196395",
+        "brand:zh": "一芳水果茶",
+        "cuisine": "bubble_tea",
+        "name": "Yi Fang Tea",
+        "name:en": "Yi Fang Tea",
+        "name:zh": "一芳水果茶",
+        "opening_hours": "Mo-Su 12:30-21:30",
+        "outdoor_seating": "no",
+        "phone": "+1 416-222-7799",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2985265,
+          43.8220981
+        ]
+      },
+      "id": "node/12190946447"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12292584986",
+        "addr:city": "Toronto",
+        "addr:housenumber": "1210",
+        "addr:province": "Ontario",
+        "addr:street": "Yonge Street",
+        "email": "toronto@thesobermarket.com",
+        "name": "The Sober Market",
+        "shop": "beverages",
+        "website": "https://www.thesobrmarket.com/",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.391658,
+          43.6817337
+        ]
+      },
+      "id": "node/12292584986"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12326900682",
+        "amenity": "cafe",
+        "brand": "Gong Cha",
+        "brand:wikidata": "Q5581670",
+        "brand:zh": "貢茶",
+        "cuisine": "bubble_tea",
+        "indoor_seating": "yes",
+        "int_name": "Gong Cha",
+        "name": "Gong Cha",
+        "name:zh": "貢茶",
+        "outdoor_seating": "no",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3994189,
+          43.6377249
+        ]
+      },
+      "id": "node/12326900682"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12629114050",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "cuisine": "bubble_tea",
+        "name": "Chatime",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4783166,
+          43.7285171
+        ]
+      },
+      "id": "node/12629114050"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12643421386",
+        "addr:housenumber": "511",
+        "addr:street": "Richmond Street West",
+        "addr:unit": "M5V 1Y4",
+        "check_date": "2025-12-10",
+        "description": "The Sobr Market is your ultimate destination for high-quality alcohol-free beverages.",
+        "email": "info@thesobrmarket.com",
+        "level": "0",
+        "name": "Sobr Market Richmond",
+        "shop": "beverages",
+        "website": "https://www.thesobrmarket.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.399837,
+          43.6470897
+        ]
+      },
+      "id": "node/12643421386"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12732329108",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "cuisine": "bubble_tea",
+        "name": "CoCo Fresh Tea & Juice",
+        "short_name": "CoCo",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3024242,
+          43.8118089
+        ]
+      },
+      "id": "node/12732329108"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770920646",
+        "amenity": "cafe",
+        "brand": "Tiger Sugar",
+        "brand:wikidata": "Q76099070",
+        "check_date": "2025-04-20",
+        "cuisine": "bubble_tea",
+        "name": "Tiger Sugar",
+        "opening_hours": "Mo-We,Su 12:00-22:30; Th 12:00-23:00; Fr-Sa 12:00-24:00",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3988474,
+          43.7098859
+        ]
+      },
+      "id": "node/12770920646"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12785231968",
+        "addr:city": "Toronto",
+        "addr:housenumber": "505",
+        "addr:postcode": "M4Y 1Y3",
+        "addr:province": "ON",
+        "addr:street": "Yonge Street",
+        "amenity": "cafe",
+        "brand": "Heytea",
+        "brand:en": "Heytea",
+        "brand:wikidata": "Q60875376",
+        "brand:zh": "喜茶",
+        "check_date": "2025-12-13",
+        "cuisine": "bubble_tea",
+        "name": "Heytea",
+        "name:en": "Heytea",
+        "name:zh": "喜茶",
+        "opening_hours": "Mo-Su 11:30-22:00",
+        "phone": "+1-416-923-6868",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3836577,
+          43.663393
+        ]
+      },
+      "id": "node/12785231968"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12785242442",
+        "addr:city": "Toronto",
+        "addr:housenumber": "21",
+        "addr:postcode": "M4Y0H1",
+        "addr:province": "ON",
+        "addr:street": "Wellesley Street West",
+        "addr:unit": "6",
+        "amenity": "cafe",
+        "brand": "Cha Payom",
+        "brand:wikidata": "Q125873635",
+        "cuisine": "bubble_tea",
+        "name": "Cha Payom",
+        "shop": "tea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3855534,
+          43.6645122
+        ]
+      },
+      "id": "node/12785242442"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12790953142",
+        "amenity": "cafe",
+        "brand": "Kung Fu Tea",
+        "brand:wikidata": "Q66023886",
+        "cuisine": "bubble_tea",
+        "internet_access": "yes",
+        "internet_access:fee": "customers",
+        "name": "Kung Fu Tea",
+        "outdoor_seating": "no",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3007285,
+          43.8248307
+        ]
+      },
+      "id": "node/12790953142"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12791886682",
+        "addr:housenumber": "25",
+        "addr:street": "The West Mall",
+        "amenity": "cafe",
+        "brand": "Gong Cha",
+        "brand:wikidata": "Q5581670",
+        "brand:zh": "貢茶",
+        "check_date": "2025-04-27",
+        "cuisine": "bubble_tea",
+        "int_name": "Gong Cha",
+        "level": "0",
+        "name": "Gong Cha",
+        "name:zh": "貢茶",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5576241,
+          43.6112997
+        ]
+      },
+      "id": "node/12791886682"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12791937821",
+        "addr:housenumber": "25",
+        "addr:street": "The West Mall",
+        "amenity": "cafe",
+        "brand": "CoCo",
+        "brand:wikidata": "Q65084369",
+        "check_date": "2025-04-27",
+        "cuisine": "bubble_tea",
+        "drive_through": "no",
+        "level": "0",
+        "name": "CoCo Fresh Tea & Juice",
+        "short_name": "CoCo",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5585871,
+          43.6132281
+        ]
+      },
+      "id": "node/12791937821"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12893596909",
+        "amenity": "cafe",
+        "check_date": "2025-06-06",
+        "cuisine": "bubble_tea",
+        "level": "-2",
+        "name": "The Alley"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3801307,
+          43.6445239
+        ]
+      },
+      "id": "node/12893596909"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12995864447",
+        "amenity": "cafe",
+        "name": "Cafe Cocoro"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.314887,
+          43.6850807
+        ]
+      },
+      "id": "node/12995864447"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13107676342",
+        "amenity": "cafe",
+        "check_date": "2025-08-29",
+        "cuisine": "bubble_tea",
+        "level": "0",
+        "name": "Presotea",
+        "outdoor_seating": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3187394,
+          43.7989275
+        ]
+      },
+      "id": "node/13107676342"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13137052024",
+        "amenity": "cafe",
+        "brand": "Chatime",
+        "brand:wikidata": "Q16829306",
+        "check_date": "2025-09-11",
+        "cuisine": "bubble_tea",
+        "name": "Chatime",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4178132,
+          43.6381237
+        ]
+      },
+      "id": "node/13137052024"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13146191204",
+        "addr:housenumber": "565",
+        "addr:street": "Yonge Street",
+        "amenity": "cafe",
+        "brand": "Gong Cha",
+        "brand:wikidata": "Q5581670",
+        "brand:zh": "貢茶",
+        "check_date": "2025-12-13",
+        "cuisine": "bubble_tea",
+        "int_name": "Gong Cha",
+        "name": "Gong Cha",
+        "name:zh": "貢茶",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3845829,
+          43.6653651
+        ]
+      },
+      "id": "node/13146191204"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13185151745",
+        "addr:housenumber": "670",
+        "addr:street": "Yonge Street",
+        "amenity": "cafe",
+        "check_date": "2025-12-13",
+        "cuisine": "tea;chinese",
+        "name": "Hero Tea",
+        "website": "https://herotea.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3856945,
+          43.6672228
+        ]
+      },
+      "id": "node/13185151745"
+    }
+  ]
+}
